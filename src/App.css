@@ -1,0 +1,126 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1; 
+  padding: var(--spacing-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header {
+  background-color: var(--dark-color);
+  color: var(--white-color);
+  padding: var(--spacing-md) var(--spacing-lg);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  color: var(--white-color);
+  font-size: 1.8rem;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.nav a {
+  color: var(--white-color);
+  font-weight: 500;
+  padding: var(--spacing-xs) 0;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.footer {
+  background-color: var(--dark-color);
+  color: var(--white-color);
+  text-align: center;
+  padding: var(--spacing-md);
+  margin-top: auto; 
+}
+
+.container {
+  max-width: 1200px;
+  margin: var(--spacing-xl) auto;
+  padding: var(--spacing-md);
+  background-color: var(--white-color);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card {
+  background-color: var(--white-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-md { margin-bottom: var(--spacing-md); }
+.mb-lg { margin-bottom: var(--spacing-lg); }
+.mt-md { margin-top: var(--spacing-md); }
+.mt-lg { margin-top: var(--spacing-lg); }
+
+.button-group {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.button-primary {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+}
+
+.button-primary:hover {
+  background-color: darken(var(--primary-color), 10%);
+}
+
+.button-secondary {
+  background-color: var(--secondary-color);
+  color: var(--white-color);
+}
+
+.button-secondary:hover {
+  background-color: darken(var(--secondary-color), 10%);
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .nav ul {
+    margin-top: var(--spacing-sm);
+    justify-content: center;
+  }
+  .main-content {
+    padding: var(--spacing-md);
+  }
+}
